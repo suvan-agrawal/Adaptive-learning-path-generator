@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Environment secrets — NEVER commit
+.env
+
+# Database files
+*.db
+*.sqlite3
+
+# VS Code
+.vscode/
+
+# Node (for React later)
+node_modules/
+build/
+dist/
+.env.local
